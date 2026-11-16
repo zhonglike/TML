@@ -1,6 +1,6 @@
 {
  "$schema": "mono/prices-seed@1",
- "generatedAt": "2026-11-09T10:57:56.999Z",
+ "generatedAt": "2026-11-16T10:42:34.653Z",
  "currency": "CNY",
  "note": "价格锚点来自公开市场行情的人工整理；CI 定时任务可覆盖本文件的 base 字段来刷新锚价。",
  "count": 535,
