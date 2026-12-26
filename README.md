@@ -1,5 +1,7 @@
 # MONO — 极简 · 暗黑经营模拟
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 > 一款以大厂极简美学（Apple / Notion / Linear / Vercel / 数据仪表盘）为视觉语言的**抽奖经营模拟游戏**。
 > 纯前端、单机、无后端、无账号、无联网依赖；主线是 GitHub Pages，副线是 WebView 套壳出 EXE / APK。
 
